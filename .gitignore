@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.venv/
+.models/
+.DS_Store
+qa/
+tmp/
+.agents/
+.codex/
+.vite/
+.playwright/
+.env
+.env.*
+!.env.example
+*.log
+:memory:.ses

@@ -1,0 +1,127 @@
+.experience-modal {
+  width: min(58rem, 100%);
+  margin-inline: auto;
+  padding-bottom: clamp(2rem, 5vw, 4rem);
+}
+
+.experience-modal__header {
+  padding-bottom: clamp(1.5rem, 3vw, 2.4rem);
+  border-bottom: 1px solid rgba(172, 229, 214, 0.16);
+}
+
+.experience-modal__eyebrow,
+.experience-modal__project-index {
+  margin: 0 0 0.8rem;
+  color: rgba(169, 235, 217, 0.62);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.experience-modal h1,
+.experience-modal h2,
+.experience-modal p {
+  margin-top: 0;
+}
+
+.experience-modal h1 {
+  max-width: 18ch;
+  margin-bottom: 0.35rem;
+  color: #ecf8f4;
+  font-family: var(--font-display);
+  font-size: clamp(2.35rem, 5vw, 4.8rem);
+  font-weight: 400;
+  line-height: 0.96;
+  letter-spacing: -0.035em;
+}
+
+.experience-modal__organization {
+  margin-bottom: 0.8rem;
+  color: rgba(218, 239, 233, 0.82);
+  font-size: clamp(0.9rem, 1.5vw, 1.05rem);
+}
+
+.experience-modal__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.4rem;
+  color: rgba(169, 207, 197, 0.62);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+}
+
+.experience-modal__context,
+.experience-modal__record-note {
+  max-width: 68ch;
+  margin: 1.6rem 0 0;
+  padding-left: 1rem;
+  color: rgba(207, 229, 223, 0.72);
+  border-left: 1px solid rgba(156, 255, 229, 0.3);
+  font-size: 0.84rem;
+  line-height: 1.7;
+}
+
+.experience-modal__section {
+  margin-top: clamp(2rem, 4vw, 3.3rem);
+}
+
+.experience-modal__section h2 {
+  max-width: 28ch;
+  margin-bottom: 0.75rem;
+  color: rgba(234, 247, 243, 0.95);
+  font-family: var(--font-display);
+  font-size: clamp(1.55rem, 3vw, 2.5rem);
+  font-weight: 400;
+  line-height: 1.05;
+}
+
+.experience-modal__tech {
+  max-width: 76ch;
+  margin-bottom: 1.25rem;
+  color: rgba(139, 238, 211, 0.68);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  line-height: 1.65;
+}
+
+.experience-modal__highlights {
+  display: grid;
+  gap: 0.8rem;
+  max-width: 76ch;
+  margin: 1.6rem 0 0;
+  padding: 0;
+  color: rgba(218, 234, 230, 0.76);
+  font-size: clamp(0.82rem, 1.2vw, 0.94rem);
+  line-height: 1.65;
+  list-style: none;
+}
+
+.experience-modal__highlights li {
+  position: relative;
+  padding-left: 1.35rem;
+}
+
+.experience-modal__highlights li::before {
+  position: absolute;
+  top: 0;
+  left: 0;
+  color: rgba(144, 255, 225, 0.58);
+  content: '›';
+}
+
+.experience-modal__project {
+  padding-top: clamp(1.5rem, 3vw, 2.5rem);
+  border-top: 1px solid rgba(172, 229, 214, 0.12);
+}
+
+@media (max-width: 700px) {
+  .experience-modal h1 {
+    padding-right: 2.25rem;
+  }
+
+  .experience-modal__meta {
+    display: grid;
+  }
+}
